@@ -1,0 +1,35 @@
+[
+    {
+        "Surname": "Шевченко",
+        "Name": "Тарас",
+        "Patronymic": "Григорович",
+        "BirthDate": {
+            "Year": 2005,
+            "Month": 3,
+            "Day": 9
+        },
+        "Gender": "Ч"
+    },
+    {
+        "Surname": "Костенко",
+        "Name": "Ліна",
+        "Patronymic": "Василівна",
+        "BirthDate": {
+            "Year": 2005,
+            "Month": 3,
+            "Day": 19
+        },
+        "Gender": "Ж"
+    },
+    {
+        "Surname": "Рильський",
+        "Name": "Максим",
+        "Patronymic": "Тадейович",
+        "BirthDate": {
+            "Year": 2005,
+            "Month": 3,
+            "Day": 19
+        },
+        "Gender": "Ч"
+    }
+]
